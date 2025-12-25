@@ -1,0 +1,27 @@
+# Rust build outputs
+target/
+
+# VCS
+.git/
+.gitignore
+
+# Local secrets / env files (never send into build context)
+.env
+.env.*
+secrets/
+
+# Logs / runtime artifacts
+logs/
+*.log
+
+# OS / editor junk
+.DS_Store
+.idea/
+.vscode/
+*.local
+
+# Frontend (not needed for the Rust-only production image)
+frontend/
+
+# Docs (optional, keeps context smaller)
+docs/
